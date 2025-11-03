@@ -96,7 +96,7 @@ class GazeboCartPolev0Env(gazebo_env.GazeboEnv):
         # Define state
         x = self.data.position[1]
         x_dot = self.data.velocity[1]
-        theta = math.atan(math.tan(self.data.position[0]))
+        theta = math.atan(math.tan(self.data.position[0])) #now in range -pi/2 to pi/2
         theta_dot = self.data.velocity[0]
         state = [round(x, 2), round(x_dot, 1), round(theta, 2), round(theta_dot, 0)]
 
